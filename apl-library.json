@@ -1,0 +1,20 @@
+{
+  "name": "pysafebrowsing",
+  "package": "pysafebrowsing",
+  "version": "1.0.0",
+  "title": "مكتبة pysafebrowsing للغة APL",
+  "description": "مكتبة pysafebrowsing للغة APL. كلمات عربية للغة APL تلف حزمة pysafebrowsing.",
+  "entry": "pysafebrowsing_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pysafebrowsing"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pysafebrowsing"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pysafebrowsing"
+}
